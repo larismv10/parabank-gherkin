@@ -19,8 +19,8 @@ De preferência ouvir em um computador, se for em celular, sugestão pra ouvir e
 |Page Object Model (POM)|Organização dos elementos e ações por página|
 |DSL própria|Centralização de ações, esperas, validações e logs|
 |LogSystem|Geração de relatórios HTML e registro dos eventos|
-|Factory pra reutilização do Login|
-|Singleton - environment.py|
+|Factory pra reutilização do Login|Reutilização do Login|
+|Singleton - environment.py|Inicialização e sessões|
 
 As dependências estão fixadas em `requirements.txt`.
 
